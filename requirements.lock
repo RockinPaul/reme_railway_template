@@ -1196,6 +1196,10 @@ mistletoe==1.6.0 \
     --hash=sha256:53f9dfb859e9b2d309915d0f06c3876253d1e24d568d0b728a32679eb4f0a187 \
     --hash=sha256:92f066c4720a25fa24bf260e6413702bbff3a5b8a93af314cb6cd8589726a8e1
     # via reme-ai
+mss==10.2.0 \
+    --hash=sha256:ab271860775545e62f29d7b11f82f279ac1048f5bbdd26cfad84830208dbd393 \
+    --hash=sha256:e79f428899280e7e64e38365b5bfed683851ebea807eeaeadaf06eb8e0d67197
+    # via reme-ai
 multidict==6.8.0 \
     --hash=sha256:003a3bddb32915c3f67096ea41d24e53edf710edb65a1f5d0c70ab40b0e4d20b \
     --hash=sha256:00be37bde741bf60871082cd347a093218c44886e99231b7516671c70f2c280d \
@@ -2136,9 +2140,9 @@ referencing==0.37.0 \
     #   jsonschema
     #   jsonschema-path
     #   jsonschema-specifications
-reme-ai==0.4.2.2 \
-    --hash=sha256:0a9105a51a5212ad0b21a15d03ac959f6309de239e25e86cd2e4b60490801801 \
-    --hash=sha256:bade036aaf9bfe8fc05a3058e8165aa8d6aa7556312ca285efc53c8f7bf8f3a4
+reme-ai==0.4.2.3 \
+    --hash=sha256:6d0acb02c2f2a17b59965f1db4f29dad8e5a43bb1fc5e911a7ff7410d60c532d \
+    --hash=sha256:fed15f49c385d452d2a88a3235e1641a46fd7b8e6e7a02dc0c7645efaf028372
     # via -r requirements.in
 reme-studio==0.1.1 \
     --hash=sha256:256db5185a0c7a4e70981d6aa4066740c9247d3486eeb851df82046d9b2003ae \
